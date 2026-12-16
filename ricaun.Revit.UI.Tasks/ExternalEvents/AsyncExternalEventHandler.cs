@@ -19,7 +19,7 @@ namespace ricaun.Revit.UI.Tasks.ExternalEvents
         public AsyncExternalEventHandler(Func<UIApplication, TResult> function)
         {
             this.function = function;
-            tcs = new TaskCompletionSource<TResult>();
+            tcs = new TaskCompletionSource<TResult>(TaskCreationOptions.RunContinuationsAsynchronously);
         }
 
         /// <summary>
