@@ -2,7 +2,7 @@
 
 [![Revit 2017](https://img.shields.io/badge/Revit-2017+-blue.svg)](https://github.com/ricaun-io/ricaun.Revit.UI.Tasks)
 [![Visual Studio 2022](https://img.shields.io/badge/Visual%20Studio-2022-blue)](https://github.com/ricaun-io/ricaun.Revit.UI.Tasks)
-[![Nuke](https://img.shields.io/badge/Nuke-Build-blue)](https://nuke.build/)
+[![Nuke](https://img.shields.io/badge/Nuke-Build-blue)](https://github.com/ricaun-io/ricaun.Nuke/)
 [![License MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Build](https://github.com/ricaun-io/ricaun.Revit.UI.Tasks/actions/workflows/Build.yml/badge.svg)](https://github.com/ricaun-io/ricaun.Revit.UI.Tasks/actions)
 [![Release](https://img.shields.io/nuget/v/ricaun.Revit.UI.Tasks?logo=nuget&label=release&color=blue)](https://www.nuget.org/packages/ricaun.Revit.UI.Tasks)
