@@ -22,7 +22,7 @@ namespace ricaun.Revit.UI.Tasks.ExternalEvents
         public AsyncExternalEventHandlerCancellation(Func<UIApplication, TResult> function, CancellationToken cancellationToken)
         {
             this.function = function;
-            tcs = new TaskCompletionSourceCancellation<TResult>(cancellationToken);
+            tcs = new TaskCompletionSourceCancellation<TResult>(TaskCreationOptions.RunContinuationsAsynchronously, cancellationToken);
         }
 
         /// <summary>

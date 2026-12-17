@@ -15,8 +15,9 @@ namespace ricaun.Revit.UI.Tasks.ExternalEvents
         /// <summary>
         /// Creates a <see cref="TaskCompletionSource{TResult}"/> with cancellation token.
         /// </summary>
+        /// <param name="creationOptions">The task creation options.</param>
         /// <param name="cancellationToken">The cancellation token.</param>
-        public TaskCompletionSourceCancellation(CancellationToken cancellationToken = default)
+        public TaskCompletionSourceCancellation(TaskCreationOptions creationOptions, CancellationToken cancellationToken = default) : base(creationOptions)
         {
             if (cancellationToken == default)
                 cancellationToken = CancellationToken.None;
